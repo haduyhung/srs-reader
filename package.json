@@ -1,0 +1,17 @@
+{
+  "name": "srs-reader",
+  "version": "1.0.0",
+  "description": "Read and parse SRS documents from .docx files using mammoth",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "read": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mammoth": "^1.12.0"
+  }
+}
